@@ -118,7 +118,7 @@
     .section-subtitle {
       font-size: 0.96rem;
       color: var(--text-secondary);
-      max-width: 620px;
+      max-width: 640px;
     }
 
     /* ==========================================================================
@@ -541,7 +541,7 @@
       display: flex;
       flex-direction: column;
       flex-grow: 1;
-      gap: 16px;
+      gap: 15px;
     }
 
     .product-top {
@@ -553,7 +553,7 @@
 
     .product-title {
       font-family: var(--font-logo);
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       font-weight: 600;
       letter-spacing: 0.04em;
       line-height: 1.35;
@@ -584,13 +584,13 @@
     .control-group {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 7px;
     }
 
     .control-header {
       display: flex;
       justify-content: space-between;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 600;
       letter-spacing: 0.14em;
       text-transform: uppercase;
@@ -601,31 +601,36 @@
       color: var(--text-primary);
     }
 
-    .color-grid {
+    .color-grid,
+    .front-design-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
     }
 
-    .color-btn {
+    .color-btn,
+    .design-btn {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 9px 12px;
+      padding: 9px 10px;
       border: 1px solid var(--border-subtle);
       background-color: var(--bg-primary);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
       color: var(--text-primary);
       transition: var(--transition);
+      text-align: center;
     }
 
-    .color-btn:hover {
+    .color-btn:hover,
+    .design-btn:hover {
       border-color: var(--text-primary);
     }
 
-    .color-btn.active {
+    .color-btn.active,
+    .design-btn.active {
       background-color: var(--text-primary);
       border-color: var(--text-primary);
       color: var(--bg-primary);
@@ -636,6 +641,7 @@
       height: 11px;
       border-radius: 50%;
       border: 1px solid rgba(128, 128, 128, 0.55);
+      flex-shrink: 0;
     }
 
     .color-dot.black { background-color: #1A1A1A; }
@@ -1095,7 +1101,12 @@
           <li><a href="#size-guide">Size Guide</a></li>
           <li><a href="#how-to-order">How to Order</a></li>
         </ul>
-        <a href="#catalog" class="nav-cta">Pre-Order</a>
+        <a
+          href="https://wa.me/6285956416628?text=Halo%20JUSTHYMN.%2C%20saya%20mau%20Pre-Order%20Batch%2001%3A%0A-%20Artikel%3A%20(ART.%2001%20%2F%20ART.%2002%20%2F%20ART.%2003)%0A-%20Warna%20Kaos%3A%20(Black%20%2F%20White)%0A-%20Desain%20Depan%20(Front)%3A%20(Tulisan%20JUSTHYMN.%20%2F%20Monogram%20JH.)%0A-%20Ukuran%3A%20(M%20%2F%20L%20%2F%20XL%20%2F%202XL)%0AMohon%20info%20ketersediaan%20slot%20%26%20detail%20pembayarannya."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-cta general-wa-preorder"
+        >Pre-Order</a>
       </nav>
 
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka Menu Navigasi" aria-expanded="false">
@@ -1110,7 +1121,13 @@
       <a href="#about" class="drawer-link">About</a>
       <a href="#size-guide" class="drawer-link">Size Guide</a>
       <a href="#how-to-order" class="drawer-link">How to Order</a>
-      <a href="#catalog" class="drawer-link" style="color: var(--accent-olive); font-weight: 700;">Pre-Order Batch 01</a>
+      <a
+        href="https://wa.me/6285956416628?text=Halo%20JUSTHYMN.%2C%20saya%20mau%20Pre-Order%20Batch%2001%3A%0A-%20Artikel%3A%20(ART.%2001%20%2F%20ART.%2002%20%2F%20ART.%2003)%0A-%20Warna%20Kaos%3A%20(Black%20%2F%20White)%0A-%20Desain%20Depan%20(Front)%3A%20(Tulisan%20JUSTHYMN.%20%2F%20Monogram%20JH.)%0A-%20Ukuran%3A%20(M%20%2F%20L%20%2F%20XL%20%2F%202XL)%0AMohon%20info%20ketersediaan%20slot%20%26%20detail%20pembayarannya."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="drawer-link general-wa-preorder"
+        style="color: var(--accent-olive); font-weight: 700;"
+      >Pre-Order Batch 01</a>
     </nav>
   </header>
 
@@ -1174,7 +1191,7 @@
           <span class="section-kicker">Batch 01 — Best Edition</span>
           <h2 class="section-title">Katalog Pre-Order</h2>
           <p class="section-subtitle">
-            Pilih warna (Black / White), lihat pratinjau desain (Back / Front), tentukan ukuran Anda, lalu klik <strong>Order via WhatsApp</strong> untuk mengirim format pesanan otomatis.
+            Pilih warna (Black / White), tentukan variasi <strong>Desain Depan (Front)</strong> (Tulisan JUSTHYMN. atau Monogram JH.), cek tampilan Back / Front, lalu pilih ukuran Anda sebelum memesan via WhatsApp.
           </p>
         </div>
 
@@ -1433,11 +1450,37 @@
   </footer>
 
   <!-- ==========================================================================
-       JAVASCRIPT: KATALOG INTERAKTIF, WHATSAPP GENERATOR & SIZE SYNC
+       JAVASCRIPT: KATALOG INTERAKTIF, VARIASI DESAIN DEPAN & WHATSAPP ORDER
        ========================================================================== -->
   <script>
     const WHATSAPP_NUMBER = '6285956416628';
     const PRODUCT_PRICE = 'Rp 140.000';
+
+    // Format pesan WhatsApp umum untuk tombol Pre-Order di Navbar
+    const GENERAL_PREORDER_MESSAGE =
+      `Halo JUSTHYMN., saya mau Pre-Order Batch 01:\n` +
+      `- Artikel: (ART. 01 / ART. 02 / ART. 03)\n` +
+      `- Warna Kaos: (Black / White)\n` +
+      `- Desain Depan (Front): (Tulisan JUSTHYMN. / Monogram JH.)\n` +
+      `- Ukuran: (M / L / XL / 2XL)\n` +
+      `Mohon info ketersediaan slot & detail pembayarannya.`;
+
+    document.querySelectorAll('.general-wa-preorder').forEach((el) => {
+      el.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(GENERAL_PREORDER_MESSAGE)}`;
+    });
+
+    // Mapping gambar Desain Depan (berlaku untuk seluruh artikel)
+    const FRONT_DESIGNS = ['Tulisan JUSTHYMN.', 'Monogram JH.'];
+    const FRONT_IMAGES = {
+      'Tulisan JUSTHYMN.': {
+        Black: './front-justhymn-black.png',
+        White: './front-justhymn-white.png'
+      },
+      'Monogram JH.': {
+        Black: './front-jh-black.png',
+        White: './front-jh-white.png'
+      }
+    };
 
     const PRODUCTS = [
       {
@@ -1447,15 +1490,9 @@
         shortLabel: 'OWN YOUR PACE',
         description: 'PROGRESS IS PERSONAL // JUSTHYMN. EST. 2026',
         price: PRODUCT_PRICE,
-        images: {
-          Black: {
-            Back: './art01-black-back.png',
-            Front: './front-justhymn-black.png'
-          },
-          White: {
-            Back: './art01-white-back.png',
-            Front: './front-justhymn-white.png'
-          }
+        backImages: {
+          Black: './art01-black-back.png',
+          White: './art01-white-back.png'
         }
       },
       {
@@ -1465,15 +1502,9 @@
         shortLabel: 'BE YOUR OWN STANDARD',
         description: 'No validation needed. Measure your growth by who you were yesterday.',
         price: PRODUCT_PRICE,
-        images: {
-          Black: {
-            Back: './art02-black-back.png',
-            Front: './front-justhymn-black.png'
-          },
-          White: {
-            Back: './art02-white-back.png',
-            Front: './front-justhymn-white.png'
-          }
+        backImages: {
+          Black: './art02-black-back.png',
+          White: './art02-white-back.png'
         }
       },
       {
@@ -1483,36 +1514,40 @@
         shortLabel: 'STILL GROWING',
         description: 'CHAPTER 01 — SELF-TRIBUTE. NOT LOUD. NOT RUSHED. JUST BECOMING.',
         price: PRODUCT_PRICE,
-        images: {
-          Black: {
-            Back: './art03-black-back.png',
-            Front: './front-jh-black.png'
-          },
-          White: {
-            Back: './art03-white-back.png',
-            Front: './front-jh-white.png'
-          }
+        backImages: {
+          Black: './art03-black-back.png',
+          White: './art03-white-back.png'
         }
       }
     ];
 
     const SIZES = ['M', 'L', 'XL', '2XL'];
 
-    // State default tiap kartu: Warna Black, Tampilan Back (default), Ukuran L
+    // State default tiap kartu: Warna Black, Tampilan Back, Desain Depan Tulisan JUSTHYMN., Ukuran L
     const cardState = {};
     PRODUCTS.forEach((p) => {
       cardState[p.id] = {
         color: 'Black',
         view: 'Back',
+        frontDesign: 'Tulisan JUSTHYMN.',
         size: 'L'
       };
     });
+
+    // Penentu path gambar otomatis berdasarkan View, Warna, dan Desain Depan
+    function getProductImagePath(product, state) {
+      if (state.view === 'Back') {
+        return product.backImages[state.color];
+      }
+      return FRONT_IMAGES[state.frontDesign][state.color];
+    }
 
     function buildWhatsAppOrderUrl(product, state) {
       const message =
         `Halo JUSTHYMN., saya mau Pre-Order Batch 01:\n` +
         `- Artikel: ${product.name}\n` +
-        `- Warna: ${state.color}\n` +
+        `- Warna Kaos: ${state.color}\n` +
+        `- Desain Depan (Front): ${state.frontDesign}\n` +
         `- Ukuran: ${state.size}\n` +
         `- Harga: ${product.price}\n` +
         `Mohon info ketersediaan slot & detail pembayarannya.`;
@@ -1520,12 +1555,18 @@
       return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
     }
 
-    function createFallbackTeeSVG(product, color, view) {
-      const fillColor = color === 'Black' ? '#1A1A1A' : '#FFFFFF';
-      const strokeColor = color === 'Black' ? '#333333' : '#D5D2CA';
-      const inkColor = color === 'Black' ? '#FAF9F6' : '#1A1A1A';
-      const centerText = view === 'Back' ? product.code : 'JUSTHYMN.';
-      const subText = view === 'Back' ? product.shortLabel : 'FRONT VIEW';
+    function createFallbackTeeSVG(product, state) {
+      const fillColor = state.color === 'Black' ? '#1A1A1A' : '#FFFFFF';
+      const strokeColor = state.color === 'Black' ? '#333333' : '#D5D2CA';
+      const inkColor = state.color === 'Black' ? '#FAF9F6' : '#1A1A1A';
+
+      let centerText = product.code;
+      let subText = product.shortLabel;
+
+      if (state.view === 'Front') {
+        centerText = state.frontDesign === 'Tulisan JUSTHYMN.' ? 'JUSTHYMN.' : 'JH.';
+        subText = state.frontDesign.toUpperCase();
+      }
 
       return `
         <svg class="fallback-tee-svg" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -1533,7 +1574,8 @@
                 fill="${fillColor}" stroke="${strokeColor}" stroke-width="2.5" stroke-linejoin="round"/>
           <path d="M88 22 C96 38 124 38 132 22" fill="none" stroke="${strokeColor}" stroke-width="2"/>
           <text x="110" y="96" text-anchor="middle" fill="${inkColor}"
-                font-family="Cinzel, serif" font-size="11" font-weight="700" letter-spacing="1.5">
+                font-family="Cinzel, serif" font-size="${state.view === 'Front' && state.frontDesign === 'Monogram JH.' ? '18' : '11'}"
+                font-weight="700" letter-spacing="1.5">
             ${centerText}
           </text>
           <text x="110" y="114" text-anchor="middle" fill="${inkColor}" opacity="0.72"
@@ -1551,11 +1593,15 @@
       const fallbackEl = document.getElementById(`fallback-${productId}`);
       if (!product || !imgEl || !fallbackEl) return;
 
-      const expectedPath = product.images[state.color][state.view];
+      const expectedPath = getProductImagePath(product, state);
+      const previewLabel = state.view === 'Front'
+        ? `${state.color} — Front (${state.frontDesign})`
+        : `${state.color} — Back Preview`;
+
       imgEl.style.display = 'none';
       fallbackEl.innerHTML = `
-        ${createFallbackTeeSVG(product, state.color, state.view)}
-        <span class="fallback-caption">${state.color} — ${state.view} Preview</span>
+        ${createFallbackTeeSVG(product, state)}
+        <span class="fallback-caption">${previewLabel}</span>
         <span class="fallback-path">${expectedPath}</span>
       `;
       fallbackEl.classList.add('visible');
@@ -1566,7 +1612,7 @@
 
       grid.innerHTML = PRODUCTS.map((product) => {
         const state = cardState[product.id];
-        const imgSrc = product.images[state.color][state.view];
+        const imgSrc = getProductImagePath(product, state);
 
         return `
           <article class="product-card" id="card-${product.id}">
@@ -1591,7 +1637,7 @@
               <img
                 id="img-${product.id}"
                 src="${imgSrc}"
-                alt="${product.name} (${state.color} - ${state.view})"
+                alt="${product.name} (${state.color} - ${state.view} - ${state.frontDesign})"
                 loading="lazy"
                 onerror="showImageFallback('${product.id}')"
               />
@@ -1609,7 +1655,7 @@
               <!-- Toggle Warna -->
               <div class="control-group">
                 <div class="control-header">
-                  <span>Warna</span>
+                  <span>Warna Kaos</span>
                   <strong id="color-label-${product.id}">${state.color}</strong>
                 </div>
                 <div class="color-grid">
@@ -1629,6 +1675,24 @@
                   >
                     <span class="color-dot white"></span> White
                   </button>
+                </div>
+              </div>
+
+              <!-- Pilihan Desain Depan (Front) untuk Semua Artikel -->
+              <div class="control-group">
+                <div class="control-header">
+                  <span>Desain Depan (Front)</span>
+                  <strong id="design-label-${product.id}">${state.frontDesign}</strong>
+                </div>
+                <div class="front-design-grid">
+                  ${FRONT_DESIGNS.map((design) => `
+                    <button
+                      type="button"
+                      class="design-btn ${state.frontDesign === design ? 'active' : ''}"
+                      data-product="${product.id}"
+                      data-design="${design}"
+                    >${design}</button>
+                  `).join('')}
                 </div>
               </div>
 
@@ -1672,7 +1736,7 @@
     function updateProductCard(productId) {
       const product = PRODUCTS.find((p) => p.id === productId);
       const state = cardState[productId];
-      const nextImg = product.images[state.color][state.view];
+      const nextImg = getProductImagePath(product, state);
 
       // Update gambar & reset fallback
       const imgEl = document.getElementById(`img-${productId}`);
@@ -1681,11 +1745,12 @@
         fallbackEl.classList.remove('visible');
         imgEl.style.display = 'block';
         imgEl.src = nextImg;
-        imgEl.alt = `${product.name} (${state.color} - ${state.view})`;
+        imgEl.alt = `${product.name} (${state.color} - ${state.view} - ${state.frontDesign})`;
       }
 
       // Update label teks
       document.getElementById(`color-label-${productId}`).textContent = state.color;
+      document.getElementById(`design-label-${productId}`).textContent = state.frontDesign;
       document.getElementById(`size-label-${productId}`).textContent = state.size;
 
       // Update state aktif tombol
@@ -1696,6 +1761,9 @@
       card.querySelectorAll('.color-btn').forEach((btn) => {
         btn.classList.toggle('active', btn.dataset.color === state.color);
       });
+      card.querySelectorAll('.design-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.design === state.frontDesign);
+      });
       card.querySelectorAll('.size-btn').forEach((btn) => {
         btn.classList.toggle('active', btn.dataset.size === state.size);
       });
@@ -1705,10 +1773,11 @@
       waLink.href = buildWhatsAppOrderUrl(product, state);
     }
 
-    // Event delegation untuk interaksi katalog
+    // Event delegation untuk seluruh kontrol interaktif katalog
     document.getElementById('catalogGrid').addEventListener('click', (e) => {
       const viewBtn = e.target.closest('.view-btn');
       const colorBtn = e.target.closest('.color-btn');
+      const designBtn = e.target.closest('.design-btn');
       const sizeBtn = e.target.closest('.size-btn');
 
       if (viewBtn) {
@@ -1718,6 +1787,12 @@
       } else if (colorBtn) {
         const { product, color } = colorBtn.dataset;
         cardState[product].color = color;
+        updateProductCard(product);
+      } else if (designBtn) {
+        const { product, design } = designBtn.dataset;
+        cardState[product].frontDesign = design;
+        // Otomatis arahkan ke tampilan Front agar pembeli langsung melihat perubahannya
+        cardState[product].view = 'Front';
         updateProductCard(product);
       } else if (sizeBtn) {
         const { product, size } = sizeBtn.dataset;
